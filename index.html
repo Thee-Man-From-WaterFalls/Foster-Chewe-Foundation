@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Foster Chewe Foundation — Empowering Youth Through Sports & Health</title>
+    <meta name="description" content="Foster Chewe Foundation - empowering youth and communities through sports, health, and sustainable living. Youth-led NGO based in Lusaka, Zambia." />
+    <meta name="keywords" content="youth sports, Lusaka, running events, volunteer Zambia, NGO Zambia, community development, clean water projects, health campaigns" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/media/logo.jpg" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NGO",
+      "name": "Foster Chewe Foundation",
+      "url": "https://www.fosterchewefoundation.org",
+      "logo": "https://www.fosterchewefoundation.org/assets/media/logo.svg",
+      "description": "Youth-led NGO empowering communities through sports, health, and sustainable living in Lusaka, Zambia",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plot No 1085, Ndeke Village",
+        "addressLocality": "Meanwood",
+        "addressRegion": "Lusaka",
+        "addressCountry": "ZM"
+      },
+      "sameAs": [
+        "https://www.facebook.com/fosterchewefoundation",
+        "https://www.instagram.com/fosterchewefoundation"
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">
+          <img src="assets/media/logo.svg" alt="Foster Chewe Foundation logo" />
+          <span>Foster Chewe Foundation</span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">
+          <span class="sr-only">Toggle navigation</span>Menu
+        </button>
+        <nav id="siteNav" class="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="get-involved.html">Get Involved</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html">News</a>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-slideshow">
+        <div class="slideshow-container">
+          <div class="slide active">
+            <img src="assets/media/image-1.jpg" alt="Foster Chewe Foundation - Youth Sports Program" loading="eager">
+            <div class="slide-content">
+              <h1>Empowering Youth Through Sports</h1>
+              <p>Inspiring the next generation through athletics, teamwork, and healthy living.</p>
+              <div class="slide-cta">
+                <a class="btn" href="events.html">View Programs</a>
+                <a class="btn ghost" href="donate.html">Donate Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/media/image-2.jpg" alt="Foster Chewe Foundation - Clean Water Project" loading="lazy">
+            <div class="slide-content">
+              <h1>Clean Water for Healthy Communities</h1>
+              <p>Providing access to safe drinking water through our borehole projects.</p>
+              <div class="slide-cta">
+                <a class="btn" href="events.html">Learn More</a>
+                <a class="btn ghost" href="donate.html">Support Water Projects</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/media/image-3.jpg" alt="Foster Chewe Foundation - Community Health" loading="lazy">
+            <div class="slide-content">
+              <h1>Building Healthier Communities</h1>
+              <p>Promoting wellness and disease prevention through education and outreach.</p>
+              <div class="slide-cta">
+                <a class="btn" href="events.html">Health Programs</a>
+                <a class="btn ghost" href="contact.html">Get Involved</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/media/logo.jpg" alt="Foster Chewe Foundation - Logo" loading="lazy">
+            <div class="slide-content">
+              <h1>Join the Foster Chewe Foundation</h1>
+              <p>Together, we're creating lasting change in Zambian communities.</p>
+              <div class="slide-cta">
+                <a class="btn" href="about.html">About Us</a>
+                <a class="btn ghost" href="contact.html">Contact Us</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Navigation arrows -->
+          <button class="slide-btn prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+          <button class="slide-btn next-btn" onclick="changeSlide(1)">&#10095;</button>
+          
+          <!-- Dots indicator -->
+          <div class="dots-container">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="container">
+          <h2 class="text-center">Our Impact Areas</h2>
+          <div class="highlights-grid">
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fa-solid fa-running"></i></div>
+              <h3>Sports for Change</h3>
+              <p>Using sports to inspire discipline, teamwork, and health among youths through football, running, and community games.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fa-solid fa-water"></i></div>
+              <h3>Clean Water Access</h3>
+              <p>Supporting communities with boreholes and water-awareness projects. We've successfully completed 1 borehole project in 2024.</p>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fa-solid fa-heart"></i></div>
+              <h3>Healthy Living</h3>
+              <p>Promoting wellness, hygiene, and disease prevention through outreach programs and partnerships with medical institutions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact">
+        <div class="container">
+          <h2 class="text-center">Our Impact</h2>
+          <p class="text-center">Every project we run brings hope, health, and growth to the people we serve.</p>
+          <div class="impact-stats">
+            <div class="stat-item">
+              <span class="stat-number">0+</span>
+              <span class="stat-label">Youths Reached</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">0+</span>
+              <span class="stat-label">Borehole Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">0+</span>
+              <span class="stat-label">Community Events</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">0%</span>
+              <span class="stat-label">Community Focused</span>
+            </div>
+          </div>
+          <script>
+            const stats = document.querySelectorAll('.stat-number');
+            const observer = new IntersectionObserver(entries => {
+              entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                  stats.forEach(stat => {
+                    const target = parseInt(stat.textContent);
+                    let count = 0;
+                    const increment = target / 100;
+                    const interval = setInterval(() => {
+                      count += increment;
+                      stat.textContent = Math.ceil(count);
+                      if (count >= target) {
+                        clearInterval(interval);
+                      }
+                    }, 10);
+                  });
+                  observer.unobserve(entry.target);
+                }
+              });
+            });
+            observer.observe(document.querySelector('.impact-stats'));
+            
+          </script>
+          <h2>Impact Stories</h2>
+          <div class="story-card">
+            <blockquote>"Before the borehole was drilled, families walked long distances for water. Today, children can attend school more regularly, and the community is healthier and more united."</blockquote>
+            <div class="story-author">— Community Leader, Ndeke Village</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container">
+          <h2>Join the Movement</h2>
+          <p>Volunteer, run, or donate — every action helps someone live a healthier life.</p>
+          <div class="cta-actions">
+            <a class="btn ghost" href="events.html">View Programs</a>
+            <a class="btn ghost" href="contact.html">Become a Volunteer</a>
+            <a class="btn ghost" href="donate.html">Support Our Work</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="latest container">
+        <h2>Recent Highlights</h2>
+        <div class="news-grid">
+          <div class="news-item">
+            <div class="news-content">
+              <h4>Youth Night Run 2025</h4>
+              <div class="news-date">January 2025</div>
+              <p>Promoting fitness and health awareness among young people in Lusaka through our exciting night run event.</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-content">
+              <h4>Water Awareness & Borehole Project</h4>
+              <div class="news-date">2024</div>
+              <p>Successfully completed borehole project in Ndeke Village, Meanwood, providing clean water access to families.</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-content">
+              <h4>Community Clean-Up Drive</h4>
+              <div class="news-date">Ongoing</div>
+              <p>Encouraging hygiene and environmental care through regular community clean-up initiatives.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Foster Chewe Foundation</h3>
+          <p>Empowering Youth • Promoting Health • Building Sustainable Communities</p>
+          <p><strong>Address:</strong><br>
+          Plot No 1085, Ndeke Village<br>
+          Meanwood, Lusaka, Zambia</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav">
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="get-involved.html">Get Involved</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html">News</a>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy & Terms</a>
+        </nav>
+      </div>
+      <div class="container copyright">© <span id="year"></span> Foster Chewe Foundation — All rights reserved.</div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

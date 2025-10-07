@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gallery — Foster Chewe Foundation</title>
+    <meta name="description" content="View photos and videos from Foster Chewe Foundation events, programs, and community impact in Lusaka, Zambia." />
+    <meta name="keywords" content="FCF gallery, youth sports photos, Lusaka events, community photos Zambia, NGO activities" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="icon" href="assets/media/logo.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">
+          <img src="assets/media/logo.svg" alt="Foster Chewe Foundation logo" />
+          <span>Foster Chewe Foundation</span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">
+          <span class="sr-only">Toggle navigation</span>Menu
+        </button>
+        <nav id="siteNav" class="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="get-involved.html">Get Involved</a>
+          <a href="gallery.html" class="active">Gallery</a>
+          <a href="news.html">News</a>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1>Photo & Video Gallery</h1>
+          <p>Capturing moments of impact, joy, and community transformation through our programs and events.</p>
+        </div>
+      </section>
+
+      <section class="container" style="padding: 4rem 0;">
+        <div class="gallery-filters">
+          <button class="btn small filter-btn active" data-filter="all">All</button>
+          <button class="btn small filter-btn" data-filter="sports">Sports</button>
+          <button class="btn small filter-btn" data-filter="health">Health</button>
+          <button class="btn small filter-btn" data-filter="water">Water Projects</button>
+          <button class="btn small filter-btn" data-filter="community">Community</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-category="sports">
+            <img src="assets/media/image-1.jpg" alt="Youth sports program participants" loading="lazy" />
+            <div class="gallery-overlay">
+              <h3>Youth Sports Tournament</h3>
+              <p>Empowering youth through sports and teamwork</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="water">
+            <img src="assets/media/image-2.jpg" alt="Borehole water project completion" loading="lazy" />
+            <div class="gallery-overlay">
+              <h3>Borehole Project 2024</h3>
+              <p>Providing clean water to Ndeke Village</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="health">
+            <img src="assets/media/image-3.jpg" alt="Community health campaign" loading="lazy" />
+            <div class="gallery-overlay">
+              <h3>Health & Wellness Campaign</h3>
+              <p>Promoting healthy living in our communities</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="community">
+            <img src="assets/media/logo.jpg" alt="Foster Chewe Foundation team" loading="lazy" />
+            <div class="gallery-overlay">
+              <h3>Our Team</h3>
+              <p>Dedicated volunteers making a difference</p>
+            </div>
+          </div>
+
+          <!-- Placeholder for more images -->
+          <div class="gallery-item placeholder" data-category="sports">
+            <div class="placeholder-content">
+              <i class="fa-solid fa-image"></i>
+              <p>More photos coming soon</p>
+            </div>
+          </div>
+
+          <div class="gallery-item placeholder" data-category="community">
+            <div class="placeholder-content">
+              <i class="fa-solid fa-image"></i>
+              <p>More photos coming soon</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="container">
+          <h2 class="text-center">Social Media Feed</h2>
+          <p class="text-center">Follow us on Instagram and Facebook for daily updates and stories from our community.</p>
+          
+          <!-- Instagram Feed Placeholder -->
+          <div id="instagram-feed" class="social-feed">
+            <div class="feed-placeholder">
+              <i class="fa-brands fa-instagram"></i>
+              <p>Connect with us on Instagram</p>
+              <a href="https://www.instagram.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer" class="btn small">@fosterchewefoundation</a>
+            </div>
+          </div>
+          
+          <!-- Note: To integrate live Instagram feed, use Instagram Basic Display API or embed widget -->
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container">
+          <h2>Share Your Story</h2>
+          <p>Been part of our programs? Share your photos and tag us on social media!</p>
+          <div class="cta-actions">
+            <a class="btn ghost" href="https://www.facebook.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a class="btn ghost" href="https://www.instagram.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="btn ghost" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>Foster Chewe Foundation</h3>
+          <p>Empowering Youth • Promoting Health • Building Sustainable Communities</p>
+          <p><strong>Address:</strong><br>
+          Plot No 1085, Ndeke Village<br>
+          Meanwood, Lusaka, Zambia</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/fosterchewefoundation" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav">
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="events.html">Events</a>
+          <a href="get-involved.html">Get Involved</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html">News</a>
+          <a href="partners.html">Partners</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy & Terms</a>
+        </nav>
+      </div>
+      <div class="container copyright">© <span id="year"></span> Foster Chewe Foundation — All rights reserved.</div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
